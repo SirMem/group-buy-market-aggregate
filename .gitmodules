@@ -1,0 +1,12 @@
+[submodule "frontend-user"]
+	path = frontend-user
+	url = https://github.com/SirMem/group-buy-market-frontend-user.git
+[submodule "frontend-merchant"]
+	path = frontend-merchant
+	url = https://github.com/SirMem/group-buy-market-frontend-merchant.git
+[submodule "group-buy-market-master"]
+	path = group-buy-market-master
+	url = https://github.com/SirMem/group-buy-market-master.git
+[submodule "s-pay-mall-ddd-market-master"]
+	path = s-pay-mall-ddd-market-master
+	url = https://github.com/SirMem/s-pay-mall-ddd-market-master.git
